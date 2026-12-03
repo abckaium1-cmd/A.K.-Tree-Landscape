@@ -1798,34 +1798,10 @@
         align-items: center;
         text-align: center;
       }
-      .hero-split,
       .split-12,
       .split-12--reversed,
       .vs-wrapper {
         grid-template-columns: 1fr;
-      }
-      .hero-split {
-        padding-block: clamp(1.75rem, 4dvh, 3rem) clamp(4.5rem, 10dvh, 7rem);
-        gap: clamp(1.75rem, 4vw, 2.75rem);
-      }
-      .hero-left {
-        padding-right: 0;
-        align-items: center;
-        text-align: center;
-      }
-      .hero-checklist {
-        align-items: center;
-      }
-      .hero-cta-box {
-        margin-inline: auto;
-      }
-      .hero-right {
-        justify-content: center;
-        padding-top: 0;
-      }
-      .hero-photo-frame {
-        width: min(100%, clamp(18rem, 66vw, 26rem));
-        margin-inline: auto;
       }
       .services-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -1845,21 +1821,25 @@
       .footer-mobile-compact {
         display: flex;
       }
-      .site-header {
-        padding-block: 1rem 0.75rem;
+      .hero-split {
+        grid-template-columns: 1fr;
       }
-      .brand-logo {
-        height: 3.45rem;
+      .hero-left {
+        padding-right: 0;
+        align-items: center;
+        text-align: center;
       }
       .hero-seo-label {
         text-align: center;
       }
       .hero-h1 {
-        font-size: clamp(2.15rem, 10vw, 3.1rem);
         text-align: center;
       }
       .hero-line {
         white-space: normal;
+      }
+      .hero-checklist {
+        align-items: center;
       }
       .hero-checklist li {
         justify-content: center;
@@ -1879,16 +1859,7 @@
         height: 1px;
       }
       .hero-right {
-        width: 100%;
         justify-content: center;
-      }
-      .hero-photo-frame {
-        width: 100%;
-        max-width: 100%;
-      }
-      .hero-emblem-badge {
-        right: 0.45rem;
-        bottom: -0.85rem;
       }
       .services-grid {
         display: flex;
@@ -3356,7 +3327,7 @@
       if (!heroLeft || !heroFrame) return;
 
       function update() {
-        if (window.innerWidth <= 960) {
+        if (window.innerWidth <= 767) {
           heroFrame.style.removeProperty('--hero-square-size');
           return;
         }
